@@ -1,6 +1,9 @@
 body, .offcanvas{
     background-color: #1b1b1b !important;
 }
-header img{
+header ,footer{
+    background-color: #000;
+}
+.nav{
     width: 7%;
 }
