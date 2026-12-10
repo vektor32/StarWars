@@ -1,9 +1,27 @@
 body, .offcanvas{
     background-color: #1b1b1b !important;
 }
-header ,footer{
+footer{
     background-color: #000;
 }
 .nav{
     width: 7%;
+}
+
+
+.card{
+    background-color: #000;
+    color: #fff;
+}
+.film_card{
+    border: 2px solid  #ffc107;
+}
+.people_card, .species_card{
+    border: 2px solid  #0dcaf0;
+}
+.planets_card{
+    border: 2px solid  #198754;
+}
+.vehicles_card, .starships_card{
+    border: 2px solid  #dc3545;
 }

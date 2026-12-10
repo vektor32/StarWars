@@ -6,26 +6,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/all.css">
-    <title>SW - Katalógus</title>
+    <link rel="stylesheet" href="css/style.css">
+    <title>SW - Fő oldal</title>
 </head>
 
 <body>
     <header class="pt-5 pb-5">
         <nav class="navbar navbar-dark bg-black fixed-top px-5 border-bottom border-warning border-5">
             <div class="container-fluid">
-                    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
-                        data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
-                        <span class="navbar-toggler-icon"></span>
-                    </button>
-                    <a class="navbar-brand" href="#">Offcanvas navbar</a>
-                    <a class="navbar-brand" href="#">Offcanvas navbar</a>
-                    <a class="navbar-brand" href="#">Offcanvas navbar</a>
-                    <img src="img/Star_Wars_Logo.svg.webp" class="nav" alt="Star wars logo" title="a mi logónk">
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <a class="navbar-brand" href="#">Offcanvas navbar</a>
+                <a class="navbar-brand" href="#">Offcanvas navbar</a>
+                <a class="navbar-brand" href="#">Offcanvas navbar</a>
+                <img src="img/Star_Wars_Logo.svg.webp" class="nav" alt="Star wars logo" title="a mi logónk">
                 <div class="offcanvas text-bg-dark offcanvas-start" tabindex="-1" id="offcanvasNavbar"
                     aria-labelledby="offcanvasNavbarLabel">
                     <div class="offcanvas-header text-white bg-black  border-bottom border-warning border-3">
                         <img src="img/Star_Wars_Logo.svg.webp" class="w-25 " alt="Star wars logo" title="a mi logónk">
-                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                            aria-label="Close"></button>
                     </div>
                     <div class="offcanvas-body">
                         <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 text-center">
@@ -35,13 +37,13 @@
                             <li class="nav-item">
                                 <a class="nav-link" href="#">Katalógus</a>
                             </li>
-                             <li class="nav-item">
+                            <li class="nav-item">
                                 <a class="nav-link" href="#">Verseny</a>
                             </li>
-                             <li class="nav-item">
+                            <li class="nav-item">
                                 <a class="nav-link" href="#">Új Felvétel</a>
                             </li>
-                             <li class="nav-item">
+                            <li class="nav-item">
                                 <a class="nav-link" href="#">Új Fiók létrehozás</a>
                             </li>
                         </ul>
@@ -49,15 +51,51 @@
                 </div>
             </div>
         </nav>
+        <div class="fo_cim d-flex align-items-center">
+            <div class="container text-center">
+                <div class="">
+                    <img src="img/Star_Wars_Logo_Wide.png" alt="">
+                </div>
+            </div>
+        </div>
+        <video autoplay muted loop id="myVideo" class="asd_video" controls>
+            <source src="img/stock-footage-blue-warp-speed-space-travel-hyperspace-stars-flying-background.webm"
+                type="video/mp4">
+            <source src="img/stock-footage-blue-warp-speed-space-travel-hyperspace-stars-flying-background.webm"
+                type="video/mp4">
+        </video>
     </header>
-    <main>
+    <main class="hatter">
+        <section class="hatter text-white">
+            <div class="container text-center">
+                <h1 class="m-0 py-4"><span class="text-warning">Csillagok Háborúja</span><br>Adattár</h1>
+            </div>
+            <div class="container my-3">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim quas atque quaerat facere nostrum beatae quia minus voluptates culpa eaque, nihil unde expedita accusamus error sit dicta neque quod in?</p>
+                    </div>
+                    <div class="col-lg-6">
+                        <img src="" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class=" ">
+            <div class="container">
+                <div class="eredmeny row">
 
+                </div>
+            </div>
+
+        </section>
     </main>
     <footer class="text-center p-3 text-warning">
         <p class="m-0">&copy; Minden jog az erővel fenntartva !</p>
     </footer>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
     <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
 </body>
 
 </html>
