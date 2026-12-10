@@ -10,10 +10,29 @@
     min-height: 400px;
 }
 #myVideo {
-    z-index: -10100000;
+    z-index: -10000;
   position: fixed;
   right: 0;
   bottom: 0;
   min-width: 100%;
   min-height: 100%;
 }
+.promo_kep{
+    min-width: 500px;
+    min-height: 300px;
+    width: 500px;
+    height: 300px;
+    background-color: red;
+    margin: 0 auto;
+    border-radius: 30px;
+    border: 2px solid #ffc107;
+}
+footer {
+    padding: 30px 0px ;
+}
+.carousel-inner div{
+    min-width: 500px;
+    min-height: 300px;
+    width: 500px;
+    height: 300px;
+}   

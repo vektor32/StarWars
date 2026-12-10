@@ -2,6 +2,8 @@ const fajtak=["films","people","planets","species","vehicles", "starships"]
 const szinesfajtak=["film_card","people_card","planets_card","species_card","vehicles_card", "starships_card"]
 var eredmeny=document.querySelector(".eredmeny")
 document.querySelector("video").defaultPlaybackRate  = 0.5;
+
+/*
 async function init() {
     eredmeny.innerHTML=``
     for (let i = 0; i < fajtak.length; i++) {
@@ -34,3 +36,4 @@ function kiir(data, index) {
     }
 }
 init()
+*/
