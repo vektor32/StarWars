@@ -1,0 +1,33 @@
+main {
+    min-height: 90vh;
+}
+
+ul .gombok {
+    color: #fff;
+    border-radius: 5px;
+}
+
+ul .gombok.active {
+    color: #000;
+    background-color: #fff !important;
+    transform: scale(1.2);
+    margin-bottom: 4px !important;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+
+ul .gombok:hover {
+    color: #fff;
+}
+ul .active.bg-primary{
+    border: #337AB7 solid 2px !important;
+}
+ul .active.bg-danger{
+    border: #D9534F solid 2px !important;
+}
+ul .active.bg-warning{
+    border: #F0AD4E solid 2px !important;
+}
+ul .active.bg-success{
+    border: #5CB85C solid 2px !important;
+}
