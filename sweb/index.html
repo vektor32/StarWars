@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/style_mobile.css">
     <link rel="stylesheet" href="css/style.css">
     <title>SW - Fő oldal</title>
 </head>
@@ -18,9 +19,11 @@
                     data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
-                <a class="navbar-brand" href="#fo_cim">Fő cím</a>
-                <a class="navbar-brand" href="#leiras">Leírás</a>
-                <a class="navbar-brand" href="#kep_menu">Kép menü</a>
+                <div class="HideOnMobile">
+                    <a class="navbar-brand" href="#fo_cim">Fő cím</a>
+                    <a class="navbar-brand" href="#leiras">Leírás</a>
+                    <a class="navbar-brand" href="#kep_menu">Kép menü</a>
+                </div>
                 <img src="img/Star_Wars_Logo.svg.webp" class="nav" alt="Star wars logo" title="a mi logónk">
                 <div class="offcanvas text-bg-dark offcanvas-start" tabindex="-1" id="offcanvasNavbar"
                     aria-labelledby="offcanvasNavbarLabel">
@@ -90,63 +93,47 @@
             </div>
         </section>
         <section id="kep_menu" class="container text-center hatter">
-            <h2 class="py-5 m-0">ASDASD</h2>
-            <div class="col-lg-6 kepek pb-5 text-center">
-                <div id="carouselExample" class="carousel slide">
-                    <div class="carousel-inner">
-                        <div class="carousel-item active">
-                            <a href="hozzaad.html">
-                                <img src="img/Star_Wars_uj_felvetel.jpg" class="d-block w-100" alt="...">
-                            </a>
-                        </div>
-                        <div class="carousel-item">
-                            <a href="Katalogus.html">
-                                <img src="img/Star_Wars_katalogus.png" class="d-block w-100" alt="...">
-                            </a>
-                        </div>
-                        <div class="carousel-item">
-                            <a href="verseny.html">
-                                <img src="img/Star_Wars_katonak.webp" class="d-block w-100" alt="...">
-                            </a>
-                        </div>
+            <h2 class="py-5 m-0">Oldalválasztó</h2>
+
+            <div class="carousel-container">
+
+                <button class="arrow left" id="left">
+                    &#10094;
+                </button>
+
+                <div class="carousel" id="carousel">
+
+                    <div class="card">
+                        <a href="hozzaad.html">
+                            <img class="meno_kepek" src="img/Star_Wars_uj_felvetel.jpg" alt="">
+
+                            <p>Új adat hozzáadása</p>
+                        </a>
                     </div>
-                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample"
-                        data-bs-slide="prev">
-                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Previous</span>
-                    </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample"
-                        data-bs-slide="next">
-                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Next</span>
-                    </button>
+
+
+
+                    <div class="card">
+                        <a href="verseny.html">
+                            <img class="meno_kepek" src="img/Star_Wars_fight.jpg" alt="">
+                            <p>Verseny</p>
+                        </a>
+                    </div>
+
+
+                    <div class="card">
+                        <a href="Katalogus.html">
+                            <img class="meno_kepek" src="img/Star_Wars_katonak.webp" alt="">
+                            <p>Katalógus</p>
+                        </a>
+                    </div>
                 </div>
+
+                <button class="arrow right" id="right">
+                    &#10095;
+                </button>
+
             </div>
-
-            <section class="gamecarousel">
-                <h2>Games</h2>
-                <div class="slideshow">
-                    <div class="slide"><a href="doom93.html"><img src="images/doom93_bg.jpeg" alt="Doom"
-                                title="Doom"></a></div>
-                    <div class="slide"><a href="doom2.html"><img src="images/doom2_bg.jpg" alt="Doom 2: Hell on Earth"
-                                title="Doom 2: Hell on Earth"></a></div>
-                    <div class="slide"><a href="doom64.html"><img src="images/doom64_bg.jpg" alt="Doom 64"
-                                title="Doom 64"></a></div>
-                    <div class="slide"><a href="doom3.html"><img src="images/doom3_bg.png" alt="Doom 3"
-                                title="Doom 3"></a></div>
-                    <div class="slide"><a href="doom16.html"><img src="images/doom16_bg.jpg" alt="Doom 2016"
-                                title="Doom 2016"></a></div>
-                    <div class="slide"><a href="doomEternal.html"><img src="images/doomEternal_bg.jpeg"
-                                alt="Doom Eternal" title="Doom Eternal"></a></div>
-                    <div class="slide"><a href="doomDark.html"><img src="images/doomDark_bg.webp"
-                                alt="Doom: The Dark Ages" title="Doom: The Dark Ages"></a></div>
-                </div>
-
-            </section>
-
-
-          
-
         </section>
     </main>
     <footer class="text-center text-warning">
@@ -155,7 +142,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
     <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/script.js"></script>
-    
+
 
 </body>
 

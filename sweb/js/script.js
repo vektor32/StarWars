@@ -22,51 +22,6 @@ async function init() {
 
 
 
-document.querySelector(".bolygo_hozzaad").addEventListener("click", async () => {
-    var b_nev = document.querySelector(".b_nev").value;
-    var b_forg = document.querySelector(".b_forg").value;
-    var b_grav = document.querySelector(".b_grav").value;
-    var b_egh = document.querySelector(".b_egh").value;
-    var b_felszin = document.querySelector(".b_felszin").value;
-    var b_nep = document.querySelector(".b_nep").value;
-    if (b_nev == "" || b_forg == "" || b_grav == "" || b_egh == "" || b_felszin == "" || b_nep == "") {
-        alert("Töltse ki az összes adatot!")
-    } else {
-        try {
-            var response = await fetch("https://reeldev.hu/api/6b111633568ec630234689/Star_Wars_API", {
-                method: "POST",
-                headers: {
-                    'Content-Type': 'application/json'
-                },
-                body: JSON.stringify({
-                    name: String(b_nev),
-                    rotation_period: String(b_forg),
-                    climate: String(b_egh),
-                    terrain: String(b_felszin),
-                    population: String(b_nep),
-                    url: "https://swapi.info/api/planets/1"
-                })
-            });
-            var data = await response.json()
-            if (data['message'] == "Data created") {
-                alert("Sikeres hozáadás!")
-                document.querySelector(".b_nev").value = "";
-                document.querySelector(".b_forg").value = "";
-                document.querySelector(".b_grav").value = "";
-                document.querySelector(".b_egh").value = "";
-                document.querySelector(".b_felszin").value = "";
-                document.querySelector(".b_nep").value = "";
-            }
-        } catch (error) {
-            alert(error)
-        }
-    }
-})
-
-
-
-
-
 function kiir(data, index) {
     for (let j = 0; j < data.length; j++) {
         var filme=(index==0 ? data[j].title : data[j].name)
@@ -104,3 +59,52 @@ function getKep(nev){
         return"img/datas/clanker.webp"
     }
 }
+
+
+
+
+var carousel = document.querySelector("#carousel");
+
+document.querySelector("#right").addEventListener("click", () => {
+    carousel.scrollBy({
+        left: 500,
+        behavior: "smooth"
+    });
+});
+
+document.querySelector("#left").addEventListener("click", () => {
+    carousel.scrollBy({
+        left: -500,
+        behavior: "smooth"
+    });
+});
+
+
+var isDown = false;
+var startX;
+var scrollLeft;
+
+carousel.addEventListener("mousedown", (e) => {
+    isDown = true;
+    startX = e.pageX;
+    scrollLeft = carousel.scrollLeft;
+});
+
+carousel.addEventListener("mouseleave", () => {
+    isDown = false;
+});
+
+carousel.addEventListener("mouseup", () => {
+    isDown = false;
+});
+
+carousel.addEventListener("mousemove", (e) => {
+    if (!isDown) return;
+
+    e.preventDefault();
+
+    var x = e.pageX;
+    var walk = (x - startX) * 1.5;
+
+    carousel.scrollLeft = scrollLeft - walk;
+});

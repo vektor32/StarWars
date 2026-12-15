@@ -18,9 +18,7 @@
                     data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
-                <a class="navbar-brand" href="#">Offcanvas navbar</a>
-                <a class="navbar-brand" href="#">Offcanvas navbar</a>
-                <a class="navbar-brand" href="#">Offcanvas navbar</a>
+
                 <img src="img/Star_Wars_Logo.svg.webp" class="nav" alt="Star wars logo" title="a mi logónk">
                 <div class="offcanvas text-bg-dark offcanvas-start" tabindex="-1" id="offcanvasNavbar"
                     aria-labelledby="offcanvasNavbarLabel">
@@ -63,12 +61,12 @@
                             aria-selected="true">Karakter</button>
                     </li>
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link gombok me-3 bg-danger" id="film-tab" data-bs-toggle="tab"
+                        <button class="nav-link gombok me-3 bg-warning text-dark" id="film-tab" data-bs-toggle="tab"
                             data-bs-target="#film-tab-pane" type="button" role="tab" aria-controls="film-tab-pane"
                             aria-selected="false">Film</button>
                     </li>
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link gombok me-3 bg-warning text-dark" id="jarmu-tab" data-bs-toggle="tab"
+                        <button class="nav-link gombok me-3 bg-danger " id="jarmu-tab" data-bs-toggle="tab"
                             data-bs-target="#jarmu-tab-pane" type="button" role="tab" aria-controls="jarmu-tab-pane"
                             aria-selected="false">Jármű</button>
                     </li>
@@ -84,28 +82,28 @@
                         <form>
                             <div class="mb-3">
                                 <label class="form-label">Név:</label>
-                                <input type="text" class="form-control">
+                                <input type="text" class="form-control k_nev">
                             </div>
                             <div class="row">
                                 <div class="mb-3 col-lg-4">
-                                    <label class="form-label">Magasság:</label>
-                                    <input type="number" min="1" max="1000" class="form-control">
+                                    <label class="form-label">Magasság (cm):</label>
+                                    <input type="number" min="1" max="1000" class="form-control k_magas">
                                 </div>
                                 <div class="mb-3 col-lg-4">
                                     <label class="form-label">Nem:</label>
-                                    <input type="text" class="form-control">
+                                    <input type="text" class="form-control k_gen">
                                 </div>
                                 <div class="mb-3 col-lg-4">
                                     <label class="form-label">Születési év:</label>
-                                    <input type="text" class="form-control">
+                                    <input type="text" class="form-control k_born">
                                 </div>
                             </div>
                             <div class="mb-3 ">
-                                    <label class="form-label">Eredet hely:</label>
-                                    <input type="text" class="form-control">
-                                </div>
+                                <label class="form-label">Eredet hely:</label>
+                                <input type="text" class="form-control k_hely">
+                            </div>
                             <div class="mt-5 text-center">
-                                <button type="button" class="btn btn-success fs-4">Hozzáad</button>
+                                <button type="button" class="btn btn-success karakter_hozzaad fs-4">Hozzáad</button>
                             </div>
                         </form>
                     </div>
@@ -114,28 +112,25 @@
                         <form>
                             <div class="mb-3">
                                 <label class="form-label">Cím:</label>
-                                <input type="text" class="form-control">
+                                <input type="text" class="form-control f_cim">
                             </div>
-                            <div class="mb-3">
-                                <label class="form-label">Indító szöveg:</label>
-                                <textarea class="form-control" rows="4" cols="50"></textarea>
-                            </div>
+                            
                             <div class="row">
                                 <div class="mb-3 col-lg-6">
                                     <label class="form-label">Rendező:</label>
-                                    <input type="text" class="form-control">
+                                    <input type="text" class="form-control f_rendezo">
                                 </div>
                                 <div class="mb-3 col-lg-6">
                                     <label class="form-label">Filmproducer:</label>
-                                    <input type="text" class="form-control">
+                                    <input type="text" class="form-control f_produc">
                                 </div>
                             </div>
                             <div class="mb-3">
                                 <label class="form-label">Kiadási év:</label>
-                                <input type="text" class="form-control">
+                                <input type="text" class="form-control f_ev">
                             </div>
                             <div class="mt-5 text-center">
-                                <button type="button" class="btn btn-success fs-4">Hozzáad</button>
+                                <button type="button" class="btn btn-success film_hozzaad fs-4">Hozzáad</button>
                             </div>
                         </form>
                     </div>
@@ -144,36 +139,36 @@
                         <form>
                             <div class="mb-3">
                                 <label class="form-label">Név:</label>
-                                <input type="text" class="form-control">
+                                <input type="text" class="form-control j_nev">
                             </div>
                             <div class="row">
                                 <div class="mb-3 col-lg-6">
                                     <label class="form-label">Modell:</label>
-                                    <input type="text" class="form-control">
+                                    <input type="text" class="form-control j_modell">
                                 </div>
                                 <div class="mb-3 col-lg-6">
                                     <label class="form-label">Gyártó:</label>
-                                    <input type="text" class="form-control">
+                                    <input type="text" class="form-control j_manufacturer">
                                 </div>
 
                             </div>
                             <div class="row">
                                 <div class="mb-3 col-lg-4">
                                     <label class="form-label">Maximum sebesség (km/h):</label>
-                                    <input type="number" min="1" class="form-control">
+                                    <input type="number" min="1" class="form-control j_max">
                                 </div>
                                 <div class="mb-3 col-lg-4">
                                     <label class="form-label">Legénység:</label>
-                                    <input type="number" min="1" class="form-control">
+                                    <input type="number" min="1" class="form-control j_crew">
                                 </div>
                                 <div class="mb-3 col-lg-4">
                                     <label class="form-label">Ár:</label>
-                                    <input type="number" min="1" class="form-control">
+                                    <input type="number" min="1" class="form-control j_price">
                                 </div>
                             </div>
 
                             <div class="mt-5 text-center">
-                                <button type="button" class="btn btn-success fs-4">Hozzáad</button>
+                                <button type="button" class="btn btn-success fs-4 jarmu_hozzaad">Hozzáad</button>
                             </div>
                         </form>
                     </div>
@@ -225,7 +220,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
     <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/script.js"></script>
-
+    <script src="js/hozzaad.js"></script>
     <script src="js/classes/Adatok.js"></script>
     <script src="js/classes/Film.js"></script>
     <script src="js/classes/Jarmu.js"></script>
