@@ -4,8 +4,8 @@ class Karakter extends Adatok {
     #gender;
     #homeworld;
 
-    constructor(name, height, birth_year, gender, homeworld, url) {
-        super(name, url);
+    constructor(name, height, birth_year, gender, homeworld, url, kepes) {
+        super(name, url, kepes);
         this.setHeight(height);
         this.setBirth_year(birth_year);
         this.setGender(gender);

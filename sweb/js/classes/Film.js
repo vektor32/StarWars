@@ -4,8 +4,8 @@ class Film extends Adatok {
     #producer;
     #release_date;
 
-    constructor(title, id, director, producer, release_date, url) {
-        super(title, url);
+    constructor(title, id, director, producer, release_date, url, kepes) {
+        super(title, url, kepes);
         this.setId(id);
         this.setDirector(director);
         this.setProducer(producer);

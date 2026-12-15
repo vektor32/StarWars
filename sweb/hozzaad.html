@@ -38,7 +38,7 @@
                                 <a class="nav-link" href="Katalogus.html">Katalógus</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#">Verseny</a>
+                                <a class="nav-link" href="verseny.html">Verseny</a>
                             </li>
                             <li class="nav-item">
                                 <a class="nav-link active" aria-current="page" href="#">Új Felvétel</a>
@@ -63,16 +63,18 @@
                             aria-selected="true">Karakter</button>
                     </li>
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link gombok me-3 bg-danger" id="film-tab" data-bs-toggle="tab" data-bs-target="#film-tab-pane"
-                            type="button" role="tab" aria-controls="film-tab-pane" aria-selected="false">Film</button>
+                        <button class="nav-link gombok me-3 bg-danger" id="film-tab" data-bs-toggle="tab"
+                            data-bs-target="#film-tab-pane" type="button" role="tab" aria-controls="film-tab-pane"
+                            aria-selected="false">Film</button>
                     </li>
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link gombok me-3 bg-warning text-dark" id="jarmu-tab" data-bs-toggle="tab" data-bs-target="#jarmu-tab-pane"
-                            type="button" role="tab" aria-controls="jarmu-tab-pane" aria-selected="false">Jármű</button>
+                        <button class="nav-link gombok me-3 bg-warning text-dark" id="jarmu-tab" data-bs-toggle="tab"
+                            data-bs-target="#jarmu-tab-pane" type="button" role="tab" aria-controls="jarmu-tab-pane"
+                            aria-selected="false">Jármű</button>
                     </li>
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link gombok bg-success" id="bolygo-tab" data-bs-toggle="tab" data-bs-target="#bolygo-tab-pane"
-                            type="button" role="tab" aria-controls="bolygo-tab-pane"
+                        <button class="nav-link gombok bg-success" id="bolygo-tab" data-bs-toggle="tab"
+                            data-bs-target="#bolygo-tab-pane" type="button" role="tab" aria-controls="bolygo-tab-pane"
                             aria-selected="false">Bolygó</button>
                     </li>
                 </ul>
@@ -85,40 +87,23 @@
                                 <input type="text" class="form-control">
                             </div>
                             <div class="row">
-                                <div class="mb-3 col-lg-6">
+                                <div class="mb-3 col-lg-4">
                                     <label class="form-label">Magasság:</label>
                                     <input type="number" min="1" max="1000" class="form-control">
                                 </div>
-                                <div class="mb-3 col-lg-6">
-                                    <label class="form-label">Tömörség:</label>
-                                    <input type="number" min="1" max="1000" class="form-control">
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="mb-3 col-lg-6">
-                                    <label class="form-label">Haj szín:</label>
+                                <div class="mb-3 col-lg-4">
+                                    <label class="form-label">Nem:</label>
                                     <input type="text" class="form-control">
                                 </div>
-                                <div class="mb-3 col-lg-6">
-                                    <label class="form-label">Bőrszín:</label>
-                                    <input type="text" class="form-control">
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="mb-3 col-lg-6">
-                                    <label class="form-label">Szem szín:</label>
-                                    <input type="text" class="form-control">
-                                </div>
-                                <div class="mb-3 col-lg-6">
+                                <div class="mb-3 col-lg-4">
                                     <label class="form-label">Születési év:</label>
                                     <input type="text" class="form-control">
                                 </div>
                             </div>
-                            <div class="mb-3">
-                                <label class="form-label">Nem:</label>
-                                <input type="text" class="form-control">
-                            </div>
-
+                            <div class="mb-3 ">
+                                    <label class="form-label">Eredet hely:</label>
+                                    <input type="text" class="form-control">
+                                </div>
                             <div class="mt-5 text-center">
                                 <button type="button" class="btn btn-success fs-4">Hozzáad</button>
                             </div>
@@ -161,47 +146,30 @@
                                 <label class="form-label">Név:</label>
                                 <input type="text" class="form-control">
                             </div>
-                            <div class="mb-3">
-                                <label class="form-label">Modell:</label>
-                                <input type="text" class="form-control">
-                            </div>
                             <div class="row">
+                                <div class="mb-3 col-lg-6">
+                                    <label class="form-label">Modell:</label>
+                                    <input type="text" class="form-control">
+                                </div>
                                 <div class="mb-3 col-lg-6">
                                     <label class="form-label">Gyártó:</label>
                                     <input type="text" class="form-control">
                                 </div>
-                                <div class="mb-3 col-lg-6">
-                                    <label class="form-label">Ár:</label>
-                                    <input type="number" min="1" class="form-control">
-                                </div>
+
                             </div>
                             <div class="row">
-                                <div class="mb-3 col-lg-6">
-                                    <label class="form-label">Hossz:</label>
+                                <div class="mb-3 col-lg-4">
+                                    <label class="form-label">Maximum sebesség (km/h):</label>
                                     <input type="number" min="1" class="form-control">
                                 </div>
-                                <div class="mb-3 col-lg-6">
+                                <div class="mb-3 col-lg-4">
                                     <label class="form-label">Legénység:</label>
                                     <input type="number" min="1" class="form-control">
                                 </div>
-                            </div>
-                            <div class="row">
                                 <div class="mb-3 col-lg-4">
-                                    <label class="form-label">Utasok:</label>
+                                    <label class="form-label">Ár:</label>
                                     <input type="number" min="1" class="form-control">
                                 </div>
-                                <div class="mb-3 col-lg-4">
-                                    <label class="form-label">Tárhely mennyisége:</label>
-                                    <input type="number" min="1" class="form-control">
-                                </div>
-                                <div class="mb-3 col-lg-4">
-                                    <label class="form-label">Jármű besorolás:</label>
-                                    <input type="text" class="form-control">
-                                </div>
-                            </div>
-                            <div class="mb-3">
-                                <label class="form-label">Nem:</label>
-                                <input type="text" class="form-control">
                             </div>
 
                             <div class="mt-5 text-center">
@@ -209,53 +177,41 @@
                             </div>
                         </form>
                     </div>
-                    <div class="tab-pane fade  py-4" id="bolygo-tab-pane" role="tabpanel" aria-labelledby="bolygo-tab"
-                        tabindex="0">
+                    <div class="tab-pane fade  py-4 bolygo_form" id="bolygo-tab-pane" role="tabpanel"
+                        aria-labelledby="bolygo-tab" tabindex="0">
                         <form>
                             <div class="mb-3">
                                 <label class="form-label">Név:</label>
-                                <input type="text" class="form-control">
+                                <input type="text" class="form-control b_nev">
                             </div>
                             <div class="row">
                                 <div class="mb-3 col-lg-6">
-                                    <label class="form-label">Forgási idő:</label>
-                                    <input type="number" min="1" class="form-control">
-                                </div>
-                                <div class="mb-3 col-lg-6">
-                                    <label class="form-label">Keringési idő:</label>
-                                    <input type="number" min="1" class="form-control">
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="mb-3 col-lg-6">
-                                    <label class="form-label">Átmérő:</label>
-                                    <input type="number" min="1" class="form-control">
+                                    <label class="form-label">Forgási idő (óra):</label>
+                                    <input type="number" min="1" class="form-control b_forg">
                                 </div>
                                 <div class="mb-3 col-lg-6">
                                     <label class="form-label">Gravitáció (g):</label>
-                                    <input type="number" min="1" class="form-control">
+                                    <input type="number" min="1" class="form-control b_grav">
                                 </div>
                             </div>
-                           
-                            <div class="mb-3">
-                                <label class="form-label">Éghajlat:</label>
-                                <input type="text" class="form-control">
-                            </div>
-                            <div class="mb-3">
-                                <label class="form-label">Felszín:</label>
-                                <input type="text" class="form-control">
-                            </div>
-                            <div class="mb-3">
-                                <label class="form-label">Van felszíni víz (Igen = 1 / Nem = 0):</label>
-                                <input type="number" min="0" max="1" class="form-control">
+
+                            <div class="row">
+                                <div class="mb-3 col-lg-6">
+                                    <label class="form-label">Éghajlat:</label>
+                                    <input type="text" class="form-control b_egh">
+                                </div>
+                                <div class="mb-3 col-lg-6">
+                                    <label class="form-label">Felszín:</label>
+                                    <input type="text" class="form-control b_felszin">
+                                </div>
                             </div>
                             <div class="mb-3">
                                 <label class="form-label">Népesség:</label>
-                                <input type="text" class="form-control">
+                                <input type="number" min="0" class="form-control b_nep">
                             </div>
 
                             <div class="mt-5 text-center">
-                                <button type="button" class="btn btn-success fs-4">Hozzáad</button>
+                                <button type="button" class="btn btn-success bolygo_hozzaad fs-4">Hozzáad</button>
                             </div>
                         </form>
                     </div>
@@ -269,6 +225,13 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
     <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/script.js"></script>
+
+    <script src="js/classes/Adatok.js"></script>
+    <script src="js/classes/Film.js"></script>
+    <script src="js/classes/Jarmu.js"></script>
+    <script src="js/classes/Karakter.js"></script>
+    <script src="js/classes/Bolygo.js"></script>
+    <script src="js/classes/Felhasznalo.js"></script>
 </body>
 
 </html>

@@ -4,8 +4,8 @@ class Bolygo extends Adatok {
     #terrain;
     #population;
 
-    constructor(name, rotation_period, climate, terrain, population, url) {
-        super(name, url);
+    constructor(name, rotation_period, climate, terrain, population, url, kepes) {
+        super(name, url, kepes);
         this.setRotation_period(rotation_period);
         this.setClimate(climate);
         this.setTerrain(terrain);

@@ -5,8 +5,8 @@ class Jarmu extends Adatok {
     #maxSpeed;
     #crew;
 
-    constructor(name, model, manufacturer, cost, maxSpeed, crew, url) {
-        super(name, url);
+    constructor(name, model, manufacturer, cost, maxSpeed, crew, url, kepes) {
+        super(name, url, kepes);
         this.setModel(model);
         this.setManufacturer(manufacturer);
         this.setCost(cost);
